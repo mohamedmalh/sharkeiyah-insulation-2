@@ -96,6 +96,19 @@ h1.biz{font-size:20px;line-height:1.5;margin:0 0 6px;font-weight:700;color:#0b3d
 .sticky .btn{min-height:50px;font-size:15.5px}
 @media(min-width:560px){body{background:#e9eff5}}
 </style>
+<!-- TikTok Pixel Code Start -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r;ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+
+  ttq.load('DCDA60JC77U4IHGH2PAG');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- TikTok Pixel Code End -->
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -244,6 +257,32 @@ h1.biz{font-size:20px;line-height:1.5;margin:0 0 6px;font-weight:700;color:#0b3d
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"RoofingContractor","name":"شركة عوازل أسطح الشرقية","telephone":"+966530368363","areaServed":[{"@type":"City","name":"الدمام"},{"@type":"City","name":"الظهران"},{"@type":"City","name":"الخبر"},{"@type":"City","name":"القطيف"},{"@type":"City","name":"سيهات"},{"@type":"City","name":"صفوى"},{"@type":"City","name":"بقيق"},{"@type":"City","name":"الجبيل"},{"@type":"City","name":"راس تنورة"},{"@type":"City","name":"الهفوف"},{"@type":"City","name":"الأحساء"}],"knowsLanguage":"ar"}
+</script>
+<script>
+/* TikTok Pixel: fire Contact on call / WhatsApp buttons */
+(function () {
+  function fireContact(kind, label) {
+    if (!window.ttq || typeof window.ttq.track !== 'function') { return; }
+    window.ttq.track('Contact', {
+      content_id: kind,
+      content_type: 'product',
+      content_name: label,
+      value: 1,
+      currency: 'SAR'
+    });
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target;
+    while (el && el !== document && !(el.tagName === 'A' && el.getAttribute('href'))) { el = el.parentNode; }
+    if (!el || el === document || el.tagName !== 'A') { return; }
+    var href = el.getAttribute('href') || '';
+    if (href.indexOf('tel:') === 0) {
+      fireContact('call_button', 'اتصل الآن');
+    } else if (href.indexOf('wa.me') !== -1 || href.indexOf('whatsapp') !== -1) {
+      fireContact('whatsapp_button', 'واتساب');
+    }
+  }, true);
+})();
 </script>
 </body>
 </html>
